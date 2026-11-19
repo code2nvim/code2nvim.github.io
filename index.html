@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>My test page</title>
+    <link href="https://cdn.jsdelivr.net/npm/@unocss/reset/tailwind-compat.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@unocss/runtime"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "htm": "https://cdn.jsdelivr.net/npm/htm/+esm",
+          "preact": "https://cdn.jsdelivr.net/npm/preact@11.3.0/+esm",
+          "@preact/signals": "https://cdn.jsdelivr.net/npm/@preact/signals@2.12.0/+esm?external=preact"
+        }
+      }
+    </script>
+    <style>
+      [un-cloak] {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body un-cloak>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
